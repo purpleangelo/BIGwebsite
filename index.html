@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIG - Bawa Indonesia Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        
+        /* The Circle of Growth Shape - Custom Clip Path */
+        .circle-of-growth {
+            clip-path: circle(70% at 30% 50%);
+            background: linear-gradient(90deg, #EF4123, #FFA400);
+        }
+
+        .btn-primary {
+            background-color: #EF4123;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #FFA400;
+            transform: translateY(-2px);
+        }
+        
+        .text-big-red { color: #EF4123; }
+        .bg-big-orange { background-color: #FFA400; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-3xl font-bold tracking-tighter text-big-red">
+                big<span class="text-gray-400 font-light">.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#about" class="hover:text-big-red">About Us</a>
+                <a href="#services" class="hover:text-big-red">Services</a>
+                <a href="#ecosystem" class="hover:text-big-red">Ecosystem</a>
+                <a href="#contact" class="btn-primary text-white px-5 py-2 rounded-full text-sm">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative overflow-hidden bg-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="z-10">
+                <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                    Go BIG. <br>
+                    <span class="text-big-red">Go Global.</span>
+                </h1>
+                <p class="text-xl text-gray-600 font-light mb-8 max-w-lg">
+                    "What if Indonesian products could stand proudly on the global stage?" [cite: 70] 
+                    We bridge the gap between local excellence and global opportunity. [cite: 74, 98]
+                </p>
+                <div class="flex space-x-4">
+                    <button class="btn-primary text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-red-200">
+                        Explore Premium Products
+                    </button>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="circle-of-growth w-full aspect-square rounded-full flex items-center justify-center overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80" alt="Premium Indonesian Furniture" class="object-cover w-full h-full opacity-90">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-gray-100">
+                    <p class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-1">Our Archetype</p>
+                    <p class="text-lg font-bold">The Builder [cite: 115]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-gray-50 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">A Trustworthy Global Bridge</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light">
+                        As part of the <strong>Lorena Group Ecosystem</strong>, BIG is born to empower Indonesia's digital economy. [cite: 93, 133] 
+                        We don’t just offer a platform; we offer a partnership rooted in trust, ethics, and premium standards.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed font-light">
+                        We curate only the finest Indonesian resources—from hospitality-grade furniture to luxury lifestyle goods—ensuring every product meets global market expectations. [cite: 66, 104]
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm">
+                        <div class="text-big-red text-4xl mb-4 font-bold">01</div>
+                        <h3 class="font-bold mb-2">Empowerment [cite: 103]</h3>
+                        <p class="text-sm text-gray-500">Equipping creators with tools to grow beyond borders. [cite: 104]</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm mt-8">
+                        <div class="text-big-red text-4xl mb-4 font-bold">02</div>
+                        <h3 class="font-bold mb-2">Growth [cite: 105]</h3>
+                        <p class="text-sm text-gray-500">Evolving local brands into global success stories. [cite: 106]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Our Curated Categories</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto font-light">Connecting international buyers with ethical, high-standard sourcing from the heart of Indonesia.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer">
+                <div class="h-80 rounded-3xl overflow-hidden mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1538688540455-12f6b0d6fdb3?auto=format&fit=crop&q=80" alt="Furniture" class="object-cover w-full h-full group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <h3 class="absolute bottom-6 left-6 text-white text-2xl font-bold">Furniture</h3>
+                </div>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="h-80 rounded-3xl overflow-hidden mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80" alt="Lifestyle" class="object-cover w-full h-full group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <h3 class="absolute bottom-6 left-6 text-white text-2xl font-bold">Lifestyle</h3>
+                </div>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="h-80 rounded-3xl overflow-hidden mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80" alt="Hospitality" class="object-cover w-full h-full group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                    <h3 class="absolute bottom-6 left-6 text-white text-2xl font-bold">Hospitality</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ecosystem" class="py-24 bg-[#111] text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-4xl font-bold mb-8">Integrated Digital Ecosystem [cite: 66, 133]</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-white/10 rounded-lg flex-shrink-0 flex items-center justify-center font-bold text-big-orange">Pro</div>
+                        <div>
+                            <h4 class="font-bold">BIG Pro</h4>
+                            <p class="text-gray-400 text-sm">Professional tools for business owners. [cite: 137]</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-white/10 rounded-lg flex-shrink-0 flex items-center justify-center font-bold text-big-orange">Com</div>
+                        <div>
+                            <h4 class="font-bold">BIG Commerce</h4>
+                            <p class="text-gray-400 text-sm">Expanding global sales channels. [cite: 137]</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-white/10 rounded-lg flex-shrink-0 flex items-center justify-center font-bold text-big-orange">Del</div>
+                        <div>
+                            <h4 class="font-bold">BIG Delivery</h4>
+                            <p class="text-gray-400 text-sm">Powered by Lorena Group's logistics network. [cite: 137]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-gradient-to-br from-big-red to-big-orange p-1 rounded-[3rem]">
+                    <div class="bg-[#111] rounded-[2.9rem] p-8">
+                         <p class="text-xl font-light italic opacity-80">"Together, they form one mission - Empowering Indonesia to Go Global." [cite: 135]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-12 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-2xl font-bold text-big-red mb-4 md:mb-0">big</div>
+            <p class="text-gray-400 text-sm">©BIG 2025 All Rights Reserved. [cite: 473]</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="text-gray-400 hover:text-big-red">LinkedIn</a>
+                <a href="#" class="text-gray-400 hover:text-big-red">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
